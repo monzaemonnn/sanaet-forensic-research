@@ -1,0 +1,4 @@
+event_type,amount_sanaet,mint_authority,signature,impact_on_supply,notes
+Initial Token Minting,1000000000.0,XkW4p5pnoLm2BYwMW4NHcXPPaZUbttb1QSggwJreLVy,Genesis,"+1,000,000,000.000000",Original total supply minted at launch.
+SPL Burn / BurnChecked Instructions,2559.637429,Individual Holders / Protocol Operations,Multiple,"-2,559.637429",Exact cumulative SPL protocol-level supply reduction.
+May 27 Incinerator Token Lockup,913363646.0,75TpF4mDTC888MJC5Y7GFriibSQvGKePAhLrnZP9mwPx,2Nq6Eznmt99f9rV7ZTQDyB2npvKNxfSwNjPwLMKY5N86nWhjFj3uoKFG7iKwdNiPuA4bkXKdweNwRL16JEg5wvk7,0.000000 (Transfer to Incinerator ATA),"Executed via transferChecked to incinerator token account. Unrecoverable tokens, but on-chain mint supply remains unchanged."

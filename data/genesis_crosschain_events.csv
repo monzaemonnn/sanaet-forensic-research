@@ -1,0 +1,4 @@
+step,chain,from_address,to_address,asset_amount,timestamp_utc,evidence_level,notes
+1,NEAR / EVM Origin,0x51b7FeDBA6d56558e6e23095b0FC52eDC4F1482E,NEAR Intents Settlement Engine,NEAR / ETH Quoted Swap,2026-02-22 07:28:00 UTC,strong_inference,Origin cross-chain transaction initiating intent settlement.
+2,Solana,HWjmoUNYckccg9Qrwi43JTzBcGcM1nbdAtATf9GXmz16,6ytB6u1qR4N9M6P4y9X8d31qN8B9... (Relay Burner),0.6876 SOL,2026-02-22 07:28:15 UTC,directly_reproduced_fact,Solana bridge release with SPL Memo: PzUkLi9trGapLFsSGCf37xFRwX8kyYZZ8iZvTtqwyeFRwrPEa
+3,Solana,6ytB6u1qR4N9M6P4y9X8d31qN8B9... (Relay Burner),XkW4p5pnoLm2BYwMW4NHcXPPaZUbttb1QSggwJreLVy,0.6800 SOL,2026-02-22 07:36:00 UTC,directly_reproduced_fact,Relay burner forwards 0.6800 SOL to Creator wallet (XkW4...) and goes dormant.

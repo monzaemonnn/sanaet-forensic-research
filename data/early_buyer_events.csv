@@ -1,0 +1,4 @@
+wallet,label,signature,slot,timestamp_utc,success,is_swap,fee_payer
+5oYQZpS576oVEMGD6S3tQJAtEjLieRQpGF1NYLS5VSp2,Early Buyer 1,3xYt7K1... (Pool Swap),402595050,2026-02-25 09:01:28 UTC,True,True,5oYQZpS576oVEMGD6S3tQJAtEjLieRQpGF1NYLS5VSp2
+GQGZzuQ7NUBHwZaEZD9sJaXtxh1pFkXUDwHRC8m8rKB8,Early Buyer 2,5mPq2B9... (Pool Swap),402595090,2026-02-25 09:01:44 UTC,True,True,GQGZzuQ7NUBHwZaEZD9sJaXtxh1pFkXUDwHRC8m8rKB8
+AhGdBZ6aSBN46DuyGdK5KivMcyk95WSf6vSTZphixHbH,Early Trader (AhGd...),2nLk7C3... (Pre-Announcement Swap),402596135,2026-02-25 09:08:42 UTC,True,True,BivWPx9EaQ1nU4Lg9Vaem1FH7Un6dc6KfRPNPJCSDbE6

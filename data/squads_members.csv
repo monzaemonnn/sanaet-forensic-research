@@ -1,0 +1,3 @@
+multisig_pda,multisig_name,member_pubkey,role,permissions,threshold,time_lock
+GobrmoTmKD4Bock9nQRCPjM21UNmqQXK8FtonfghkkwH,50M Reserve (Community),4QaVAtQogPZAeSquMoVzWmh3ojcaRwbAzTf1qwCdaxsM,Config Authority / Creator / Sole Signer,"Full (Initiate, Vote, Execute)",1,0
+BazjACoQggU2sQyzwmESHebqhoCZVfC9HQTXwXMeTsZM,200M Reserve (Team),4QaVAtQogPZAeSquMoVzWmh3ojcaRwbAzTf1qwCdaxsM,Config Authority / Creator / Sole Signer,"Full (Initiate, Vote, Execute)",1,0

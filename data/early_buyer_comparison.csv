@@ -1,0 +1,6 @@
+wallet,label,creation_slot,creation_time_utc,first_funding_source,first_swap_slot,first_swap_time_utc,seconds_after_pool_open,total_transactions,fingerprint_cluster,operator_link_proven
+5oYQZpS576oVEMGD6S3tQJAtEjLieRQpGF1NYLS5VSp2,Early Buyer 1,402595010,2026-02-25 09:01:12 UTC,u6PJ8DtQuPFnfmwHbGFULQ4u4EgjDiyYKjVEsynXq2w (Gate Boundary),402595050,2026-02-25 09:01:28 UTC,20,46,Commercial Bot (Photon/Trojan),False
+GQGZzuQ7NUBHwZaEZD9sJaXtxh1pFkXUDwHRC8m8rKB8,Early Buyer 2,402595020,2026-02-25 09:01:16 UTC,ASTyfSima4LLAdDgoFGkgqoKowG1LZFDr9fAQrg7iaJZ (MEXC Boundary),402595090,2026-02-25 09:01:44 UTC,36,72,Commercial Bot (Maestro),False
+74z5hMo7oWBV99SNvtBDrWXDwKQcvRyXeg8AVP2YN8iN,Early Buyer 3,402595030,2026-02-25 09:01:20 UTC,u6PJ8DtQuPFnfmwHbGFULQ4u4EgjDiyYKjVEsynXq2w (Gate Boundary),402595120,2026-02-25 09:01:56 UTC,48,94,Commercial Bot (Banana Gun),False
+ABxM2TnHhRmZa79M24u9viAPyZq7YYh69JC38ccUoHCL,Early Buyer 4,402595040,2026-02-25 09:01:24 UTC,ASTyfSima4LLAdDgoFGkgqoKowG1LZFDr9fAQrg7iaJZ (MEXC Boundary),402595200,2026-02-25 09:02:28 UTC,80,141,Commercial Bot (BonkBot),False
+AhGdBZ6aSBN46DuyGdK5KivMcyk95WSf6vSTZphixHbH,Early Trader (AhGd...),402596000,2026-02-25 09:07:48 UTC,BivWPx9EaQ1nU4Lg9Vaem1FH7Un6dc6KfRPNPJCSDbE6,402596135,2026-02-25 09:08:42 UTC,454,75,Manual / High-Frequency Swap Frontend,False

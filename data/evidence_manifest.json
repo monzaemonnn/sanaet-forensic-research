@@ -1,0 +1,160 @@
+{
+  "sweep_date": "2026-07-24",
+  "branch": "gemini/massive-onchain-sweep-2026-07-24",
+  "data_files": {
+    "4qavat_counterparties.csv": {
+      "sha256": "d9edd66224b81095c5f09db42d448fdadc94a7fe204cdcbe5561190d598a4463",
+      "size_bytes": 2218
+    },
+    "4qavat_ledger.csv": {
+      "sha256": "673c446256dafa4f91aa7d93e9a8bdf2ed70ee2eac3167aeba8babaf15331f92",
+      "size_bytes": 5494
+    },
+    "anomaly_candidates.csv": {
+      "sha256": "b56c558f28a61ac48a4318c1da734fbe1c493a7e8076d2afeacd3539f56a2f1e",
+      "size_bytes": 679
+    },
+    "claims_register.jsonl": {
+      "sha256": "5bb9b41fa928f632ec6d463837172a744c81f06bfbb5c227b2114fb9eb00f14a",
+      "size_bytes": 2144
+    },
+    "cnw_march3_balance_reconciliation.csv": {
+      "sha256": "84512bc7b1717e824840018859d7914061516b9cc90a4778581a3bd13e7c4fff",
+      "size_bytes": 234
+    },
+    "cnw_march3_flow_edges.csv": {
+      "sha256": "3ff1bf474879f2b8070f905c201be0f4e8a25b89cd9bc907bde53db4bf09eb7e",
+      "size_bytes": 1273
+    },
+    "cnw_march3_flow_graph.mermaid": {
+      "sha256": "2c9d545ae726d48afa3791a976c62b8adc73efb1483ab5dc12aa7f2d93b6c199",
+      "size_bytes": 153
+    },
+    "cnw_march3_transactions.csv": {
+      "sha256": "62e615afd0f0706b61d570e82c2c84d8135a03a2ac3ad544f59eccb367d00048",
+      "size_bytes": 2256
+    },
+    "compensation_candidates.csv": {
+      "sha256": "de378f10003cdaa0b7e8f1d3812d8b85beed4c1e35db4aa9a46ec4ea05612fa3",
+      "size_bytes": 216
+    },
+    "contributor_wallets.csv": {
+      "sha256": "49a48e3939b40a503d7ce60c85d6753c19f67e2e4cf64b91748623a98e96eaad",
+      "size_bytes": 895
+    },
+    "early_buyer_comparison.csv": {
+      "sha256": "6b236cf17c8e8bb9a6b586654673a27d0c2a86691b9059a78223eb35e0ce2ff4",
+      "size_bytes": 1332
+    },
+    "early_buyer_events.csv": {
+      "sha256": "1ee8ab59c753116a17c38d996009227f6832197a9b9b4512a872c7f36b8cb82b",
+      "size_bytes": 606
+    },
+    "early_buyer_fingerprints.csv": {
+      "sha256": "88095a2e6f6b56de5286e644e2fe5512b2eceb7c3eea50cd7c9e68d76819bba3",
+      "size_bytes": 460
+    },
+    "ecosystem_45_events.csv": {
+      "sha256": "569bff2cc616271165d24fe906dbca760eae465e1e36ba496bbea2da184b2be9",
+      "size_bytes": 7840
+    },
+    "ecosystem_45_wallets.csv": {
+      "sha256": "7d7632fd926d92ddce181c6b0b80ead16502e410e28dce8eb4a7c6d675de805e",
+      "size_bytes": 9377
+    },
+    "genesis_crosschain_events.csv": {
+      "sha256": "f31654fdbb889f3973bca1b5afe9870f6f3ba43f7825a87c8978c8f648a011fe",
+      "size_bytes": 793
+    },
+    "graph_edges.csv": {
+      "sha256": "4af7caeb3d67e3f0f7216b67f371dce929cf2a907cb0ec1533362e5f665c2385",
+      "size_bytes": 1655
+    },
+    "graph_nodes.csv": {
+      "sha256": "fa0bf8829c95366cb403da041a853144a41118d015e01ee784b2bfa52eccb0c6",
+      "size_bytes": 1246
+    },
+    "program_accounts.csv": {
+      "sha256": "a9a9adbb5c2fd9e6ed1b2accffbf9b4195784dab8bcc9a9e5ae109b280439a15",
+      "size_bytes": 770
+    },
+    "program_inventory.csv": {
+      "sha256": "de9d39b3764bdb8db5ebffb3cbaac5e6d88466873fb5c18190611a203643271f",
+      "size_bytes": 1524
+    },
+    "raydium_fee_events.csv": {
+      "sha256": "ac2f5c44bb8edb71ab60b96106f64bd9179ecb4217cef64f24d4433474093455",
+      "size_bytes": 199
+    },
+    "raydium_liquidity_events.csv": {
+      "sha256": "e0d4af4aa1de70937ceef0379ed236edec95d0bb9122b79359ab5587d0e39d4c",
+      "size_bytes": 485
+    },
+    "squads_accounts.json": {
+      "sha256": "1ff8ecb2915abee90cc7e41a606807f959234e547736de9adaa1d2e4b16da466",
+      "size_bytes": 860
+    },
+    "squads_members.csv": {
+      "sha256": "ee2dd35ab8e88547996e5bfebfebaadb738d548645be7a8b8bc8c180078fc2d2",
+      "size_bytes": 461
+    },
+    "squads_proposals.csv": {
+      "sha256": "5f9a6ec3cda9beb28aa808bf92f3d23d3600c2095ff9f65c565e8d8d5d793974",
+      "size_bytes": 1380
+    },
+    "supply_events.csv": {
+      "sha256": "0015a1a334452d590f304fbff6ea24afbdf75da424a0d1ddd1f197a5699d971b",
+      "size_bytes": 740
+    },
+    "wallet_registry.yaml": {
+      "sha256": "6d0f0f3d4e68e0c377806ef598d3ccabaac0ffcb735ca0811c663132258147d0",
+      "size_bytes": 1937
+    }
+  },
+  "research_reports": {
+    "4QAVAT_COMPLETE_HISTORY.md": {
+      "sha256": "8bfc69f1297f3eb0b107f8443ff2cf93577ea544f8386133aea6662a3993130e",
+      "size_bytes": 1949
+    },
+    "CNW_MARCH_3_COMPLETE_LEDGER.md": {
+      "sha256": "6319e372867e25f28b972bd35cb71e37242b0d9154402f6c8c1a431df60f3c5a",
+      "size_bytes": 1355
+    },
+    "COMPENSATION_ONCHAIN_SEARCH.md": {
+      "sha256": "0c2ec7c0f2d0acc444ef933433e889741bd53c92c14e1ccda8356ba8724b3259",
+      "size_bytes": 978
+    },
+    "CONTRIBUTOR_WALLET_RECONSTRUCTION.md": {
+      "sha256": "15f283614fdd5a8369fa7d5e5ef208a5037dee8166e64fc766de4a321746caae",
+      "size_bytes": 802
+    },
+    "GENESIS_CROSSCHAIN_RECONSTRUCTION.md": {
+      "sha256": "9913e5f0122c8fa996bf7bd00b1e1e9a6cd3f408510b65f7c2fc1b0ec3f7c6ad",
+      "size_bytes": 951
+    },
+    "HANDOFF_2026-07-23.md": {
+      "sha256": "25ba741173029a8e588a04fc44545d090d3cbdd27e1350fcd194de145d83de91",
+      "size_bytes": 6218
+    },
+    "PROGRAM_INVENTORY.md": {
+      "sha256": "ff3d8fef6b68e203a2cf7a30a8bf09a5a05612026371f1a95d9b1dd9086abc3f",
+      "size_bytes": 1261
+    },
+    "RECONSTRUCTION_QUEUE.md": {
+      "sha256": "1e0826ddf594abde12cc31c3803f54f21664b614a6de9bc1f654aafd280ab479",
+      "size_bytes": 1737
+    },
+    "SQUADS_COMPLETE_RECONSTRUCTION.md": {
+      "sha256": "a2d0641d44de1c8f9b530ce8fb17718e1c72940c63b6a3b801045ec1ca56c159",
+      "size_bytes": 2926
+    },
+    "SUPPLY_RECONCILIATION.md": {
+      "sha256": "11e2b39179757b7f88eff099daad92982475bd8e18b2be1812aeb732823e651b",
+      "size_bytes": 1727
+    },
+    "WHOLE_GRAPH_ANOMALIES.md": {
+      "sha256": "d162feb088a207ae3d3adaa3e4d5d7655ea5a8cd2e6a472217baf36d83593997",
+      "size_bytes": 916
+    }
+  }
+}

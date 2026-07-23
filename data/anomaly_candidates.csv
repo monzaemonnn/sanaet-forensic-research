@@ -1,0 +1,4 @@
+anomaly_id,category,subject,description,evidence_level
+ANO-01,Omitted Operational Signer,4QaVAtQogPZAeSquMoVzWmh3ojcaRwbAzTf1qwCdaxsM,On-curve keypair handled 25% of token supply without inclusion in published 53-wallet operator list.,directly_reproduced_fact
+ANO-02,Shared Operational Router,CNwDF3pM1h4VuwytyjojGGefu1gKBkPT2m23wgWv8R3x,Single operational router funded both official liquidity (7WFJ...) and buyer coordinator (94Hs...).,directly_reproduced_fact
+ANO-03,Non-Burn Incinerator Transfer,May 27 Incinerator Movement (913.36M SANAET),"Executed via transferChecked to incinerator ATA, locking tokens without reducing on-chain mint supply.",directly_reproduced_fact

@@ -11,19 +11,27 @@ distributor:
   confidence: confirmed
 reserve_executor:
   address: 4QaVAtQogPZAeSquMoVzWmh3ojcaRwbAzTf1qwCdaxsM
-  role: directly signable operational reserve router
+  role: directly signable operational reserve router & sole Squads Config Authority
   curve_status: on_curve
+  confidence: confirmed
+community_reserve_multisig:
+  address: GobrmoTmKD4Bock9nQRCPjM21UNmqQXK8FtonfghkkwH
+  role: Squads V4 Multisig PDA for 50M Community Reserve
+  confidence: confirmed
+team_reserve_multisig:
+  address: BazjACoQggU2sQyzwmESHebqhoCZVfC9HQTXwXMeTsZM
+  role: Squads V4 Multisig PDA for 200M Team Reserve
   confidence: confirmed
 community_reserve:
   address: Eu3ZE6Q7dsV1xDSAV67tTFoBYXgYGaaTNdvFjEE1kjyS
-  role: probable community reserve vault
+  role: Squads V4 200M Team Reserve Vault PDA
   curve_status: off_curve
-  confidence: strong_inference
+  confidence: confirmed
 team_reserve:
   address: BzCDkgjrvmpMciSkrCsnQkRJBUmPcip27174ifPXtmWe
-  role: probable team reserve vault
+  role: Squads V4 50M Community Reserve Vault PDA
   curve_status: off_curve
-  confidence: strong_inference
+  confidence: confirmed
 liquidity_wallet:
   address: 7WFJ9jvNbejgzrsK2BKpaBAy6XDFCXKNmeFRgLKqATNw
   role: Raydium liquidity provider and LP locker

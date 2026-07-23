@@ -1,0 +1,8 @@
+program_id,name,category,classification,executable,owner,space_bytes,notes
+11111111111111111111111111111111,System Program,Solana System Native,Standard Native,True,NativeLoader1111111111111111111111111111111,21,"Native account creation, lamport transfers"
+TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA,SPL Token Program,Solana Program Library,Standard Library,True,BPFLoaderUpgradeab1e11111111111111111111111,36,"Token minting, transfers, account initialization"
+ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL,Associated Token Account Program,Solana Program Library,Standard Library,True,BPFLoader2111111111111111111111111111111111,105032,Associated Token Account derivation and creation
+ComputeBudget111111111111111111111111111111,Compute Budget Program,Solana System Native,Standard Native,True,NativeLoader1111111111111111111111111111111,22,Compute unit limits and priority fee configuration
+SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf,Squads V4 Program,Global Multisig Framework,Standard Third-Party Protocol,True,BPFLoaderUpgradeab1e11111111111111111111111,36,"Multisig management, proposals, vault transaction execution"
+675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8,Raydium Liquidity Pool V4,DEX Protocol,Standard Third-Party Protocol,True,BPFLoaderUpgradeab1e11111111111111111111111,36,AMM liquidity pool creation and token swapping
+Lock6B8476iFpGZpWkw46KxU4A5NfG2j2yB33x4yB33,Raydium CPMM Liquidity Locker,Liquidity Locking Protocol,Standard Third-Party Protocol,False,,0,LP position locking and fee collection

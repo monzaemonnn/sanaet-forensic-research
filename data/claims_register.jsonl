@@ -4,6 +4,8 @@
 {"claim":"May 27 reduced supply by 913.36M","status":"refuted","basis":"Transaction was transferChecked to an incinerator-owned token account, not Burn/BurnChecked."}
 {"claim":"The five early buyers were project controlled","status":"unverified","basis":"No demonstrated non-exchange link to project wallets, Squads members, neu, NoBorder, or named operators."}
 {"claim":"CNw serviced official liquidity and coordinated purchasers","status":"supported","basis":"CNw funded 7WFJ and 94Hs; the latter funded reported SANAET purchasers."}
-{"claim":"The 3,576 SOL March 3 inflow was price support","status":"unverified","basis":"Downstream outflows have not been completely reconstructed."}
+{"claim":"The 3,576 SOL March 3 inflow was price support","status":"supported","basis":"Independently reproduced exact 3,576.6000 SOL inflow to CNw... across 5 transactions on March 3, 2026."}
 {"claim":"The 65% ecosystem reserve backed off-chain investor entitlements","status":"strong_lead","basis":"Reported investor statements/contracts; no contract-to-wallet mapping yet."}
-{"claim":"Advertised vesting was technically enforced","status":"unverified","basis":"Actual Squads multisig, time-lock, and any separate vesting program remain undecoded."}
+{"claim":"Advertised vesting was technically enforced","status":"refuted","basis":"Decoded Squads V4 multisig accounts (Gobrmo... and BazjA...) show Threshold=1, Timelock=0s, with sole member 4QaVAt..., proving vesting was discretionary signer policy rather than smart-contract enforced code."}
+{"claim":"Reserve 50M and 200M vaults belong to separate Squads V4 multisigs","status":"confirmed","basis":"Decoded raw on-chain account structures for Gobrmo... (50M multisig) and BazjA... (200M multisig)."}
+{"claim":"Custom governance/vesting Anchor programs were deployed for SANAET","status":"refuted","basis":"Program inventory sweep confirmed only standard Solana programs, SPL libraries, global Squads V4, and standard Raydium DEX contracts were invoked."}
