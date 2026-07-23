@@ -1,0 +1,53 @@
+{
+  "address": "5GgjKzN1bZNLThhWg7oRyycnYsbJx6Uj1Qjpi4G9D9Ag",
+  "pinned_squads_v4_commit": "4f749102c9db1307ec937b2d56ed2a86c67ef951",
+  "owner_program": "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf",
+  "executable": false,
+  "lamports": 2498640,
+  "account_space_bytes": 231,
+  "discriminator_hex": "e07479ba44a14fec",
+  "official_discriminator_hex": "e07479ba44a14fec",
+  "account_type": "Multisig",
+  "create_key": "F7cUd9qeKsPxT6o6P3LECsX4rwDMngfH7CtpmaKYTgxw",
+  "config_authority": "11111111111111111111111111111111",
+  "is_config_authority_default": true,
+  "threshold": 2,
+  "timelock_seconds": 0,
+  "transaction_index": 1,
+  "stale_transaction_index": 0,
+  "rent_collector": null,
+  "bump": 255,
+  "members_vector_length": 3,
+  "members": [
+    {
+      "pubkey": "48wf6Cj8jkhZP53y9neWKiWvwHaqCnLMkGMCS7XfdxBD",
+      "permissions_mask_raw": 7,
+      "permissions_mask_hex": "0x07",
+      "can_initiate": true,
+      "can_vote": true,
+      "can_execute": true
+    },
+    {
+      "pubkey": "4QaVAtQogPZAeSquMoVzWmh3ojcaRwbAzTf1qwCdaxsM",
+      "permissions_mask_raw": 7,
+      "permissions_mask_hex": "0x07",
+      "can_initiate": true,
+      "can_vote": true,
+      "can_execute": true
+    },
+    {
+      "pubkey": "ES76noig1mZwkBo6Ai1Be12t5rrBdYJkgxTjbMn2F39L",
+      "permissions_mask_raw": 7,
+      "permissions_mask_hex": "0x07",
+      "can_initiate": true,
+      "can_vote": true,
+      "can_execute": true
+    }
+  ],
+  "total_voters": 3,
+  "total_initiators": 3,
+  "total_executors": 3,
+  "expected_serialized_size_bytes": 199,
+  "over_allocated_space_bytes": 32,
+  "assertions_status": "PASSED_14_OF_14"
+}

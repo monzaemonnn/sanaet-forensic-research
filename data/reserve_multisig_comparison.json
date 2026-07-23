@@ -1,0 +1,104 @@
+{
+  "target_community_multisig": "5GgjKzN1bZNLThhWg7oRyycnYsbJx6Uj1Qjpi4G9D9Ag",
+  "comparison_team_multisig": "D13dfr7v2Ls9gKH3hm7cNPf3iY6nVeVSbwn5xwirXJce",
+  "field_comparison": {
+    "space_bytes": {
+      "5Ggj": 231,
+      "D13d": 231,
+      "classification": "identical"
+    },
+    "account_type": {
+      "5Ggj": "Multisig",
+      "D13d": "Multisig",
+      "classification": "identical"
+    },
+    "create_key": {
+      "5Ggj": "F7cUd9qeKsPxT6o6P3LECsX4rwDMngfH7CtpmaKYTgxw",
+      "D13d": "6PaYTsmTDwVyPnyEQNAhNS3xEQjG2NLvUmvULWAzrQYJ",
+      "classification": "different"
+    },
+    "config_authority": {
+      "5Ggj": "11111111111111111111111111111111",
+      "D13d": "11111111111111111111111111111111",
+      "classification": "identical"
+    },
+    "threshold": {
+      "5Ggj": 2,
+      "D13d": 2,
+      "classification": "identical"
+    },
+    "timelock_seconds": {
+      "5Ggj": 0,
+      "D13d": 0,
+      "classification": "identical"
+    },
+    "transaction_index": {
+      "5Ggj": 1,
+      "D13d": 1,
+      "classification": "identical"
+    },
+    "stale_transaction_index": {
+      "5Ggj": 0,
+      "D13d": 0,
+      "classification": "identical"
+    },
+    "rent_collector": {
+      "5Ggj": null,
+      "D13d": null,
+      "classification": "identical"
+    },
+    "bump": {
+      "5Ggj": 255,
+      "D13d": 255,
+      "classification": "identical"
+    },
+    "members_vector_length": {
+      "5Ggj": 3,
+      "D13d": 3,
+      "classification": "identical"
+    },
+    "members_set_and_permissions": {
+      "5Ggj_members": [
+        [
+          "48wf6Cj8jkhZP53y9neWKiWvwHaqCnLMkGMCS7XfdxBD",
+          "0x07"
+        ],
+        [
+          "4QaVAtQogPZAeSquMoVzWmh3ojcaRwbAzTf1qwCdaxsM",
+          "0x07"
+        ],
+        [
+          "ES76noig1mZwkBo6Ai1Be12t5rrBdYJkgxTjbMn2F39L",
+          "0x07"
+        ]
+      ],
+      "D13d_members": [
+        [
+          "48wf6Cj8jkhZP53y9neWKiWvwHaqCnLMkGMCS7XfdxBD",
+          "0x07"
+        ],
+        [
+          "4QaVAtQogPZAeSquMoVzWmh3ojcaRwbAzTf1qwCdaxsM",
+          "0x07"
+        ],
+        [
+          "ES76noig1mZwkBo6Ai1Be12t5rrBdYJkgxTjbMn2F39L",
+          "0x07"
+        ]
+      ],
+      "classification": "identical"
+    }
+  },
+  "specific_questions_answers": {
+    "Q1_same_member_set": "YES - Both multisigs contain identical ordered member pubkeys: ['48wf6Cj8jkhZP53y9neWKiWvwHaqCnLMkGMCS7XfdxBD', '4QaVAtQogPZAeSquMoVzWmh3ojcaRwbAzTf1qwCdaxsM', 'ES76noig1mZwkBo6Ai1Be12t5rrBdYJkgxTjbMn2F39L']",
+    "Q2_permissions_identical": "YES - Every member in both multisigs has permissions mask 0x07 (Initiate, Vote, Execute)",
+    "Q3_require_two_approvals": "YES - Both multisigs have Threshold = 2 (Two Vote-authorized members were required to approve a transaction)",
+    "Q4_zero_timelock": "YES - Both multisigs have timelock = 0 seconds",
+    "Q5_autonomous_default_config": "YES - Both multisigs have config_authority set to 11111111111111111111111111111111 (Disabled / System Program)",
+    "Q6_different_create_keys": "YES - 5Ggj create_key = F7cUd9qeKsPxT6o6P3LECsX4rwDMngfH7CtpmaKYTgxw, D13d create_key = 6PaYTsmTDwVyPnyEQNAhNS3xEQjG2NLvUmvULWAzrQYJ",
+    "Q7_evidence_of_configuration_change": "NO - Both transaction_index = 1 and stale_transaction_index = 0, with config_authority disabled",
+    "Q8_could_one_member_alone_approve": "NO - Threshold is 2; two Vote-authorized members were required to approve a transaction",
+    "Q9_could_one_member_alone_execute": "YES - Any single member with Execute permission (all 3 possess 0x07) can execute a transaction once 2 approvals are obtained",
+    "Q10_established_one_person_controlled_multiple_keys": "NOT ESTABLISHED - Direct on-chain data proves 3 distinct Ed25519 public keys; beneficial ownership or multi-key control by one person is not established on-chain"
+  }
+}
