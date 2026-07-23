@@ -1,0 +1,175 @@
+diff --git a/README.md b/README.md
+index 7b01ab6..0000000 100644
+--- a/README.md
++++ b/README.md
+@@ -4,7 +4,7 @@
+
+ This repository contains the raw ledger data and the python-based forensic query scripts used to audit the lifecycle of the **Sanae Token (SANAET)** meme coin on the Solana blockchain. 
+
+-Our audit exposes the true genesis details, the obfuscated cross-chain funding origin, and a significant transaction sequence where wallets tied to SANAET's setup returned 250M tokens to the primary distributor, which then transferred 913.36M SANAET (91.3% of the total supply) to an incinerator-owned token account just days before fresh Zoom-audio reporting leaked to the public weekly press. Note that because no SPL burn instruction was executed, the tokens are locked in the incinerator-owned token account, meaning they are permanently unrecoverable, though the on-chain total supply was not reduced.
++This repository documents the token genesis, cross-chain funding path, allocation structure, Raydium liquidity setup, reserve returns, and the later transfer of 913.36M SANAET to an incinerator-owned token account. Because no SPL `Burn` or `BurnChecked` instruction was executed, the May 27 movement was not a protocol-level supply burn and did not reduce the mint supply. Interpretive claims are separated from directly reproduced on-chain facts.
+@@ -15,9 +15,10 @@
+ | **Token Contract (Mint)** | `2ieDnfWLzrat7zGFz4qFh5FMg75WkQrvmWaAHeSZoxHZ` | SPL Token Mint Address |
+ | **Creator / Authority** | `XkW4p5pnoLm2BYwMW4NHcXPPaZUbttb1QSggwJreLVy` | Mint/Authority Holder (Renounced) |
+ | **Primary Receiver** | `75TpF4mDTC888MJC5Y7GFriibSQvGKePAhLrnZP9mwPx` | Chief distributor wallet |
+-| **Squads Multisig** | `SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf` | Developer multisig contract |
++| **Squads V4 Program** | `SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf` | Global Squads V4 program ID; not the project-specific multisig |
++| **Reserve Executor** | `4QaVAtQogPZAeSquMoVzWmh3ojcaRwbAzTf1qwCdaxsM` | Directly signable operational wallet that routed 250M SANAET into reserve accounts |
+ | **Token Incinerator** | `1nc1nerator11111111111111111111111111111111` | Incinerator address |
+ | **Bridge Hot Wallet** | `HWjmoUNYckccg9Qrwi43JTzBcGcM1nbdAtATf9GXmz16` | NEAR Intents cross-chain bridge |
+@@ -24,7 +25,7 @@
+ ## 🕰️ Chronology of SANAET Activity & Timeline Correlation
+
+ 1. **Feb 22, 2026 07:28 UTC (Cross-Chain Funding):** 
+-   The developer bridges `0.6876 SOL` from the **NEAR Protocol** via the **NEAR Intents bridge** (`HWjmo...`) using bridge intent ID `442ac3ae-680c-4fbe-b5f4-6de88ad54763` to a single-use relay burner wallet (`6ytB6...`). 8 minutes later, the relay wallet sends `0.6800 SOL` to the creator wallet (`XkW4p...`) and goes completely dormant.
++   NEAR Intents infrastructure (`HWjmo...`) delivered approximately `0.6876 SOL` to relay wallet `6ytB6...`, which then sent approximately `0.6800 SOL` to creator wallet `XkW4p...`. Do not attribute the bridge customer or label a specific intent identifier until the raw SPL memo and corresponding cross-chain settlement record are re-verified.
+@@ -32,7 +33,7 @@
+ 4. **May 21, 2026 05:35 UTC (Multisig Return):** 
+    Wallets tied to SANAET's Squads multisig setup return **250,000,000 SANAET** back to the Primary Receiver/Distributor account.
+ 5. **May 27, 2026 11:08 UTC (Incinerator Transfer/Lockup):** 
+-   Exactly **one week before the Zoom recording of PM Takaichi's aide colluding with Matsui leaks (June 3)**, the distributor sends **913,363,646 SANAET (91.3% of the total supply)** to a token account owned by the Solana Token Incinerator (`1nc1nerator...`). The tokens are permanently locked and unrecoverable, though the on-chain mint supply remains unchanged.
++   The distributor sends **913,363,646 SANAET (91.3% of the original supply)** to a token account owned by the canonical Solana incinerator address (`1nc1nerator...`). The transaction was a token transfer, not an SPL supply burn. The balance is not spendable through an ordinary private key under current program semantics, while the on-chain mint supply remains unchanged.
+@@ -90,7 +91,7 @@
+
+ Use `--delay 1.0` or slower to stay below the free-tier Enhanced API limit. The script does not use Helius Developer-only history endpoints.
+
+-See [SANAET_HELIUS_DEEP_DIVE.md](SANAET_HELIUS_DEEP_DIVE.md) for the GpMZ/7WFJ liquidity-wallet findings, [SANAET_RAYDIUM_LOCK_MECHANICS.md](SANAET_RAYDIUM_LOCK_MECHANICS.md) for the LP-lock and creator-fee mechanics, [SANAET_MARKET_IMPACT.md](SANAET_MARKET_IMPACT.md) for public market-impact estimates, [SANAET_COMPENSATION_TRAIL.md](SANAET_COMPENSATION_TRAIL.md) for the public compensation/holder-response trail, and [SANAET_COMPENSATION_EXECUTION_CHECK.md](SANAET_COMPENSATION_EXECUTION_CHECK.md) for the search pass on compensation execution and verification committee output.
++See [AUDIT_UPDATE_2026-07-23.md](AUDIT_UPDATE_2026-07-23.md) for the latest corrections and reconstruction queue, [SANAET_HELIUS_DEEP_DIVE.md](SANAET_HELIUS_DEEP_DIVE.md) for the 7WFJ/Raydium findings, [SANAET_RAYDIUM_LOCK_MECHANICS.md](SANAET_RAYDIUM_LOCK_MECHANICS.md) for LP-lock and creator-fee mechanics, and the compensation notes for public-process tracking.
+
+diff --git a/helius_free_tier_probe.py b/helius_free_tier_probe.py
+index 92c3e75..0000000 100644
+--- a/helius_free_tier_probe.py
++++ b/helius_free_tier_probe.py
+@@ -34,8 +34,8 @@ KEY_SIGNATURES = {
+     "cnw_699_sol_to_94hs": "4mtd4imFe1bSjJeDcXZvwj3dGVqzfjEZwyHM2LQsK458DRXpWPCu6CG84mjaH4yBbWTnzKa3ujgD5DMehKqX56ZN",
+     "asty_706_sol_to_cnw": "4Hv124P1Zdz1ZvYmofRqsRQkAoitXSxbUUQNpHwhhGYYrTtn23idsD9rBnhwoEkSTAJ9NyoLGfZvf2yHuuTxfedK",
+     "cnw_oldest_nonce_seed": "5sqL6va4yGZpvQ2jgBpJZDMi1s9wCXe4WRespq92MSV77HtW7Dwp6GNA9obqiCNS1e3WURS9wsGectp5HS7u7T6J",
+-    "reserve_50m_receive": "3dLo885o6f1DB3UM3HVXo7F7J6C6LXUwssNgJy8BFhGpfGsuE82A1E1F4vpuwnbUz5LDcKuvQb7YyvWTFFKkiAva",
+-    "reserve_200m_receive": "38vpQmJ5nqUekXsqU4xJRdcKH5rUTvvE79mV6YiVgpbLKTdEz3MrLcAxH7qdEoQwobPjBCtJTGgWbj39tH6Rz8h8",
++    "reserve_50m_receive": "3dLo885oNqU3z2FTSgJ9KkgMrZYV5k1xcXXmEKyikjpBovGXV5AyBJYga94nck4bS9ijsd1Z44pRQvCMUS6MQUa6",
++    "reserve_200m_receive": "38vpQmJ5GUoTq82f5tpEgPjtxhBkfxyFom7KWwVDZjXomkz3GMcweudegN1boPHZyhJ6qQRJi7Q7bnQkkWxXE2DW",
+     "clawback_50m": "5uDBzpyiBTBUfu8SFCeLKh2GP4Gu42vkNgAxgmdkWvk3b5cFARM9jxkEE4gREFdWocgK73j7XKN7Fg5MuW6qYPMr",
+     "clawback_200m": "47JuksPrFGuFJkNbKPmeyvg1mPt9MTG1tnafobVwX9sdXBPaNB41K7yvJ5xMdTR2Wj4GhJRpxxbLNHMiNbnaXsvd",
+     "incinerator_lockup": "2Nq6Eznmt99f9rV7ZTQDyB2npvKNxfSwNjPwLMKY5N86nWhjFj3uoKFG7iKwdNiPuA4bkXKdweNwRL16JEg5wvk7",
+@@ -162,6 +162,13 @@ def flatten_enhanced(enhanced_items, labels_by_signature):
+     rows = []
+     for tx in enhanced_items:
+         sig = tx.get("signature")
++        transaction_error = tx.get("transactionError")
++        if transaction_error:
++            # Preserve failed attempts in the raw JSON output, but do not flatten
++            # their described transfers into executed movement totals.
++            continue
++
+         base = {
+             "label": labels_by_signature.get(sig, ""),
+             "signature": sig,
+@@ -171,7 +178,7 @@ def flatten_enhanced(enhanced_items, labels_by_signature):
+             "type": tx.get("type"),
+             "source": tx.get("source"),
+             "fee_payer": tx.get("feePayer"),
+-            "transaction_error": json.dumps(tx.get("transactionError") or "", sort_keys=True),
++            "transaction_error": "",
+             "description": tx.get("description", ""),
+         }
+
+diff --git a/AUDIT_UPDATE_2026-07-23.md b/AUDIT_UPDATE_2026-07-23.md
+new file mode 100644
+index 0000000..0000000
+--- /dev/null
++++ b/AUDIT_UPDATE_2026-07-23.md
+@@ -0,0 +1,116 @@
++# SANAET Audit Update — 2026-07-23
++
++This note records corrections and high-priority findings developed after a broader review of the repository, raw transaction references, Japanese-language reporting, X/Yahoo Real-Time archives, official project statements, and Diet records.
++
++## Evidence standard
++
++Distinguish direct on-chain facts, authoritative external attribution, supported inference, and unverified allegation. CEX hot-wallet interaction identifies an exchange boundary; it normally does not identify the customer behind the transfer. Wallet relationships do not establish real-world identity.
++
++## Corrections
++
++### `SQDS4...` is not the project multisig
++
++`SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf` is the global Squads V4 program ID. The actual project multisig PDA, vault PDAs, proposal accounts, members, threshold, config authority, and time-lock remain to be decoded.
++
++### `4QaVAt...` is not a PDA
++
++`4QaVAtQogPZAeSquMoVzWmh3ojcaRwbAzTf1qwCdaxsM` is on the Ed25519 curve and therefore cannot be a Solana PDA. It is compatible with an ordinary directly signable keypair. It controlled the source token account used to route 200M SANAET to `Eu3ZE...` and 50M SANAET to `BzCD...`.
++
++The downstream reserve owners `Eu3ZE...` and `BzCD...` are off-curve and are stronger candidates for program-derived Squads vault accounts.
++
++### Reserve receive signatures
++
++The verified reserve-deposit signatures are:
++
++- 50M: `3dLo885oNqU3z2FTSgJ9KkgMrZYV5k1xcXXmEKyikjpBovGXV5AyBJYga94nck4bS9ijsd1Z44pRQvCMUS6MQUa6`
++- 200M: `38vpQmJ5GUoTq82f5tpEgPjtxhBkfxyFom7KWwVDZjXomkz3GMcweudegN1boPHZyhJ6qQRJi7Q7bnQkkWxXE2DW`
++
++Earlier values in `helius_free_tier_probe.py` were incorrect full base58 strings.
++
++### May 27 was not an SPL supply burn
++
++The May 27 transaction was a `transferChecked` to a token account owned by Solana's canonical incinerator address. It did not execute `Burn` or `BurnChecked`, and the mint supply did not decrease by 913.36M.
++
++### Liquidity wallet activity was not a token sale
++
++`7WFJ9jvNbejgzrsK2BKpaBAy6XDFCXKNmeFRgLKqATNw` supplied the initial Raydium SANAET/wSOL liquidity, received LP tokens, and locked them through Raydium's CPMM lock program. The large SANAET movements to Raydium vaults must not be presented as operator sales.
++
++## Allocation reconciliation
++
++The observed distribution reconciles to the published tokenomics:
++
++- Community: 200M through `4QaVAt...` to `Eu3ZE...`
++- Team: 50M through `4QaVAt...` to `BzCD...`
++- Liquidity: 100M to `7WFJ...`
++- Ecosystem: 650M across the distributor remainder, 45 equal wallets, `3dnv...`, and smaller allocations
++
++The published operator list contains 53 unique addresses. Two are downstream reserves rather than direct distributor recipients:
++
++- 53 listed operator addresses
++- minus 2 downstream reserves
++- equals 51 listed direct operator recipients
++- plus 6 direct contributors
++- plus omitted direct recipient `4QaVAt...`
++- equals 58 direct recipients
++
++## Strong unresolved findings
++
++### Custody and vesting
++
++The known 200M and 50M reserve token accounts did not sell and returned their full balances in May. No enforceable vesting program has yet been demonstrated. Decode the actual Squads configuration and determine whether the advertised schedules were enforced by code, a time-lock, or signer policy.
++
++### `CNw...` operational router
++
++`CNwDF3pM1h4VuwytyjojGGefu1gKBkPT2m23wgWv8R3x` funded both the disclosed liquidity wallet and `94Hs...`, which reportedly distributed SOL among coordinated SANAET buyers. This supports a shared operational router; it does not prove common beneficial ownership or wash trading.
++
++### Pre-announcement buyers
++
++Several wallets reportedly bought after the Raydium pool became visible on-chain but before public social promotion. This does not by itself establish advance off-chain knowledge. The decisive tests are failed pre-pool attempts, common non-CEX funding/collection, and uncommon transaction-construction fingerprints.
++
++### Origin story
++
++Diet records preserve allegations that token and cryptocurrency concepts were discussed during the December 17 meeting, before the publicly described February community proposal. The recording, provenance, speaker identification, meeting materials, and app-proposal history require preservation and authentication.
++
++### Genesis funding
++
++The first known creator-side SOL arrived through NEAR Intents to relay `6ytB6...`, which funded `XkW4...`. Secondary tracing links the intent to pre-existing EVM address `0x51b7FeDBA6d56558e6e23095b0FC52eDC4F1482E`. This is an identity lead, not proof of ownership by any named person or organization.
++
++The README's UUID-form bridge identifier should not be treated as the on-chain SPL memo without re-reading the raw transaction. A separate reconstruction reports the memo as `PzUkLi9trGapLFsSGCf37xFRwX8kyYZZ8iZvTtqwyeFRwrPEa`.
++
++## Required reconstructions
++
++1. Decode the actual Squads multisig, vault, proposal, member, threshold, time-lock, and config-authority graph.
++2. Reconstruct the lifetime of `4QaVAt...`, including funders, fee payers, signers, token accounts, nonce accounts, lookup tables, and reuse.
++3. Reconstruct all alleged early buyers, including failed pre-pool attempts, first buys, fees, tips, other sniper history, sales, collectors, and proceeds.
++4. Reconstruct every `CNw...` transaction around the reported March 3 3,576-SOL inflow.
++5. Reconstruct all six contributor wallets.
++6. Reconstruct the common payer and account-creation fingerprint of the 45 equal ecosystem wallets.
++7. Enumerate every genuine `Burn`/`BurnChecked` instruction and reconcile the 2,559.637429-token supply reduction.
++8. Recover the compensation disposal address and any USDC payment source.
++9. Preserve and authenticate the December meeting evidence and February proposal history.
++
++## Publication-safe current thesis
++
++> The visible SANAET reserves and initial liquidity allocation do not support a conventional reserve-dump rug-pull narrative. The stronger unresolved issues are an undisclosed directly signable operational wallet that handled 25% of supply, potentially non-enforceable vesting, a shared router between official liquidity and coordinated post-launch purchases, pre-announcement trading not yet connected to operators, and conflicting accounts of when the token concept was first discussed.

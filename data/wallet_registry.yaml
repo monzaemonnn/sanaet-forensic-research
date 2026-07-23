@@ -1,0 +1,46 @@
+mint:
+  address: 2ieDnfWLzrat7zGFz4qFh5FMg75WkQrvmWaAHeSZoxHZ
+  role: SANAET mint
+creator:
+  address: XkW4p5pnoLm2BYwMW4NHcXPPaZUbttb1QSggwJreLVy
+  role: creator / former mint authority
+  confidence: confirmed
+distributor:
+  address: 75TpF4mDTC888MJC5Y7GFriibSQvGKePAhLrnZP9mwPx
+  role: primary distributor
+  confidence: confirmed
+reserve_executor:
+  address: 4QaVAtQogPZAeSquMoVzWmh3ojcaRwbAzTf1qwCdaxsM
+  role: directly signable operational reserve router
+  curve_status: on_curve
+  confidence: confirmed
+community_reserve:
+  address: Eu3ZE6Q7dsV1xDSAV67tTFoBYXgYGaaTNdvFjEE1kjyS
+  role: probable community reserve vault
+  curve_status: off_curve
+  confidence: strong_inference
+team_reserve:
+  address: BzCDkgjrvmpMciSkrCsnQkRJBUmPcip27174ifPXtmWe
+  role: probable team reserve vault
+  curve_status: off_curve
+  confidence: strong_inference
+liquidity_wallet:
+  address: 7WFJ9jvNbejgzrsK2BKpaBAy6XDFCXKNmeFRgLKqATNw
+  role: Raydium liquidity provider and LP locker
+  confidence: confirmed
+router:
+  address: CNwDF3pM1h4VuwytyjojGGefu1gKBkPT2m23wgWv8R3x
+  role: SOL routing wallet for liquidity and coordinated buyers
+  confidence: confirmed
+buyer_coordinator:
+  address: 94HsYriFXD2ubwSWwLx5xf5TVU8Lzg1AkrZJzXVHRHXC
+  role: coordinator funding ten reported purchasers
+  confidence: strong
+squads_v4_program:
+  address: SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf
+  role: global Squads V4 program, not project multisig
+  confidence: confirmed
+raydium_vault_authority:
+  address: GpMZbSM2GgvTKHJirzeGfMFoaZ8UR2X7F4v8vHTvxFbL
+  role: Raydium vault authority
+  confidence: confirmed

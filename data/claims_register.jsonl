@@ -1,0 +1,9 @@
+{"claim":"The 200M and 50M reserve token accounts dumped SANAET","status":"refuted","basis":"Each received its allocation, had no intermediate token-account signatures, and returned the complete balance in May."}
+{"claim":"7WFJ sold the liquidity allocation","status":"refuted","basis":"Transactions were Raydium liquidity provisioning and LP locking."}
+{"claim":"4QaVAt is a Squads PDA","status":"refuted","basis":"Address is on the Ed25519 curve; PDAs are off-curve."}
+{"claim":"May 27 reduced supply by 913.36M","status":"refuted","basis":"Transaction was transferChecked to an incinerator-owned token account, not Burn/BurnChecked."}
+{"claim":"The five early buyers were project controlled","status":"unverified","basis":"No demonstrated non-exchange link to project wallets, Squads members, neu, NoBorder, or named operators."}
+{"claim":"CNw serviced official liquidity and coordinated purchasers","status":"supported","basis":"CNw funded 7WFJ and 94Hs; the latter funded reported SANAET purchasers."}
+{"claim":"The 3,576 SOL March 3 inflow was price support","status":"unverified","basis":"Downstream outflows have not been completely reconstructed."}
+{"claim":"The 65% ecosystem reserve backed off-chain investor entitlements","status":"strong_lead","basis":"Reported investor statements/contracts; no contract-to-wallet mapping yet."}
+{"claim":"Advertised vesting was technically enforced","status":"unverified","basis":"Actual Squads multisig, time-lock, and any separate vesting program remain undecoded."}
