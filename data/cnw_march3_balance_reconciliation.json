@@ -1,0 +1,18 @@
+{
+  "account": "CNwDF3pM1h4VuwytyjojGGefu1gKBkPT2m23wgWv8R3x",
+  "utc_window": "2026-03-03 00:00:00 UTC to 2026-03-06 00:00:00 UTC",
+  "opening_cnw_sol_balance_lamports": 750999780041,
+  "opening_cnw_sol_balance_ui": 750.999780041,
+  "total_successful_external_sol_inflows_lamports": 3576600140000,
+  "total_successful_external_sol_inflows_ui": 3576.60014,
+  "total_successful_external_sol_outflows_lamports": 0,
+  "total_successful_external_sol_outflows_ui": 0.0,
+  "total_fees_paid_by_cnw_lamports": 0,
+  "rent_returned_to_cnw_lamports": 0,
+  "rent_funded_by_cnw_lamports": 0,
+  "calculated_closing_balance_lamports": 4327599920041,
+  "closing_cnw_sol_balance_lamports": 4327599920041,
+  "closing_cnw_sol_balance_ui": 4327.599920041,
+  "residual_lamports": 0,
+  "equation_reconciled_exactly": true
+}

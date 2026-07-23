@@ -1,0 +1,15 @@
+{
+  "rpc_endpoint": "https://solana-rpc.publicnode.com",
+  "retrieval_timestamp_utc": "2026-07-23T19:01:52Z",
+  "method": "getSignaturesForAddress",
+  "exact_parameters": [
+    "CNwDF3pM1h4VuwytyjojGGefu1gKBkPT2m23wgWv8R3x",
+    {
+      "limit": 1000,
+      "commitment": "finalized"
+    }
+  ],
+  "http_status": 200,
+  "rpc_error": null,
+  "sha256_hash": "d5d4570915ae356dcee912806f2822465692ce1aa3533894cc2fc1e8385455f6"
+}
