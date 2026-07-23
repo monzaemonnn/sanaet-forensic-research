@@ -1,0 +1,15 @@
+{
+  "rpc_endpoint": "https://api.mainnet-beta.solana.com",
+  "method": "getSignaturesForAddress",
+  "params": [
+    "XkW4p5pnoLm2BYwMW4NHcXPPaZUbttb1QSggwJreLVy",
+    {
+      "limit": 1000
+    }
+  ],
+  "retrieval_timestamp_utc": "2026-07-23T16:19:51Z",
+  "commitment": "finalized",
+  "pagination_cursor": null,
+  "response_status": "success",
+  "sha256_hash": "de80439095443c2aa31d8d55218cffa0a7935251e8d8b18abe64ddfd888f0ba2"
+}

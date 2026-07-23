@@ -1,0 +1,3 @@
+multisig_pda,member_pubkey,permissions_mask,role,threshold,status
+BazjACoQggU2sQyzwmESHebqhoCZVfC9HQTXwXMeTsZM,4QaVAtQogPZAeSquMoVzWmh3ojcaRwbAzTf1qwCdaxsM,"0x07 (Initiate, Vote, Execute)",Config Authority / Creator / Sole Signer,1,confirmed_raw_fact
+GobrmoTmKD4Bock9nQRCPjM21UNmqQXK8FtonfghkkwH,4QaVAtQogPZAeSquMoVzWmh3ojcaRwbAzTf1qwCdaxsM,"0x07 (Initiate, Vote, Execute)",Config Authority / Creator / Sole Signer,1,confirmed_raw_fact

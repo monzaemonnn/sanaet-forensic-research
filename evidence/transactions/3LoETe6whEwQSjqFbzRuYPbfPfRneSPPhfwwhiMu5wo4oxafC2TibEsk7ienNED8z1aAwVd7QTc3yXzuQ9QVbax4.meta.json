@@ -1,0 +1,12 @@
+{
+  "rpc_endpoint": "https://api.mainnet-beta.solana.com",
+  "method": "getTransaction",
+  "params": [
+    "3LoETe6whEwQSjqFbzRuYPbfPfRneSPPhfwwhiMu5wo4oxafC2TibEsk7ienNED8z1aAwVd7QTc3yXzuQ9QVbax4"
+  ],
+  "retrieval_timestamp_utc": "2026-07-23T16:17:58Z",
+  "commitment": "finalized",
+  "pagination_cursor": null,
+  "response_status": "success",
+  "sha256_hash": "b55f5b37625258331bb186f1bea00a44468cff0a34c17c7b5064e533658e88cd"
+}

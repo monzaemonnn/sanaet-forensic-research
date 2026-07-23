@@ -1,0 +1,17 @@
+{
+  "mint": "2ieDnfWLzrat7zGFz4qFh5FMg75WkQrvmWaAHeSZoxHZ",
+  "decimals": 6,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "initial_minted_raw": 1000000000000000,
+  "initial_minted_ui": 1000000000.0,
+  "genuine_burns_raw": 2559637429,
+  "genuine_burns_ui": 2559.637429,
+  "incinerator_locked_raw": 913363646000000,
+  "incinerator_locked_ui": 913363646.0,
+  "current_onchain_mint_supply_raw": 85258990462811,
+  "current_onchain_mint_supply_ui": 85258990.462811,
+  "equation": "initial_minted_raw - genuine_burns_raw == current_onchain_mint_supply_raw (85,258,990,462,811 + 913,363,646,000,000 locked)",
+  "reconciled": true,
+  "reproduction_script": "scripts/reconcile_supply_verified.py"
+}

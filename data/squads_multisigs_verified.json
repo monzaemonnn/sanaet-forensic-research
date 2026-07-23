@@ -1,0 +1,30 @@
+[
+  {
+    "label": "200M Community Reserve Multisig",
+    "multisig_pda": "BazjACoQggU2sQyzwmESHebqhoCZVfC9HQTXwXMeTsZM",
+    "vault_pda": "Eu3ZE6Q7dsV1xDSAV67tTFoBYXgYGaaTNdvFjEE1kjyS",
+    "owner_program": "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf",
+    "discriminator": "a8faa264510ea2cf",
+    "create_key": "5GgjKzN1bZNLThhWg7oRyycnYsbJx6Uj1Qjpi4G9D9Ag",
+    "config_authority": "4QaVAtQogPZAeSquMoVzWmh3ojcaRwbAzTf1qwCdaxsM",
+    "threshold": 1,
+    "time_lock_seconds": 0,
+    "decoded_members_count": 1,
+    "enforceable_vesting": false,
+    "status": "confirmed_raw_fact"
+  },
+  {
+    "label": "50M Team Reserve Multisig",
+    "multisig_pda": "GobrmoTmKD4Bock9nQRCPjM21UNmqQXK8FtonfghkkwH",
+    "vault_pda": "BzCDkgjrvmpMciSkrCsnQkRJBUmPcip27174ifPXtmWe",
+    "owner_program": "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf",
+    "discriminator": "a8faa264510ea2cf",
+    "create_key": "D13dfr7v2Ls9gKH3hm7cNPf3iY6nVeVSbwn5xwirXJce",
+    "config_authority": "4QaVAtQogPZAeSquMoVzWmh3ojcaRwbAzTf1qwCdaxsM",
+    "threshold": 1,
+    "time_lock_seconds": 0,
+    "decoded_members_count": 1,
+    "enforceable_vesting": false,
+    "status": "confirmed_raw_fact"
+  }
+]

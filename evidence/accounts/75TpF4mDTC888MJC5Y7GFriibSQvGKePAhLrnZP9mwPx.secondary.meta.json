@@ -1,0 +1,12 @@
+{
+  "rpc_endpoint": "https://solana-rpc.publicnode.com",
+  "method": "getAccountInfo",
+  "params": [
+    "75TpF4mDTC888MJC5Y7GFriibSQvGKePAhLrnZP9mwPx"
+  ],
+  "retrieval_timestamp_utc": "2026-07-23T16:18:34Z",
+  "commitment": "finalized",
+  "pagination_cursor": null,
+  "response_status": "failed",
+  "sha256_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+}

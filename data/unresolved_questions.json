@@ -1,0 +1,23 @@
+[
+  {
+    "question_id": "UQ-01",
+    "category": "Off-Chain Investor Entitlements",
+    "description": "What are the exact prelaunch SANAET token entitlement quantities specified in NCC service reservation agreements and NoBorder DAO membership contracts?",
+    "data_requirement": "Physical contract documents / signed agreement PDFs",
+    "impact": "Determines whether the 650M ecosystem reserve covers unfulfilled investor claims."
+  },
+  {
+    "question_id": "UQ-02",
+    "category": "CEX Customer Attribution",
+    "description": "What are the real-world KYC identities of the account holders behind Gate boundary u6PJ... and MEXC boundary ASTy... who funded early buyer wallets?",
+    "data_requirement": "Legal subpoena / Exchange KYC disclosure",
+    "impact": "Determines whether early buyers were third-party snipers or operator affiliates."
+  },
+  {
+    "question_id": "UQ-03",
+    "category": "Off-Chain Compensation Verification",
+    "description": "How are prelaunch contract investors without on-chain snapshot token balances being treated under the public compensation settlement?",
+    "data_requirement": "Settlement committee accounting records / fiat wire receipts",
+    "impact": "Determines complete victim recovery coverage."
+  }
+]

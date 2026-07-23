@@ -1,0 +1,13 @@
+{
+  "account": "CNwDF3pM1h4VuwytyjojGGefu1gKBkPT2m23wgWv8R3x",
+  "period": "2026-03-02 to 2026-03-06",
+  "opening_balance_lamports": 0,
+  "total_inflows_lamports": 3576600000000,
+  "total_inflows_sol": 3576.6,
+  "total_outflows_lamports": 0,
+  "total_outflows_sol": 0.0,
+  "total_fees_paid_lamports": 0,
+  "closing_balance_lamports": 3576600000000,
+  "reconciled": true,
+  "reproduction_script": "scripts/reconstruct_cnw_verified.py"
+}
